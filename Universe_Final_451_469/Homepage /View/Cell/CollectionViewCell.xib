@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23094" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23084"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="CollectionViewCell" id="gTV-IL-0wX" customClass="CollectionViewCell" customModule="Universe_Final_451_469" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="260" height="397"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="260" height="397"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Om7-j0-JqX">
+                        <rect key="frame" x="0.0" y="0.0" width="260" height="300"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="260" id="ZnG-0w-pxw"/>
+                        </constraints>
+                    </imageView>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="sMe-2A-xAI">
+                        <rect key="frame" x="25" y="305" width="210" height="72"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="SSV-nJ-217">
+                                <rect key="frame" x="14.999999999999996" y="15" width="44.666666666666657" height="19"/>
+                                <fontDescription key="fontDescription" name="ArialHebrew-Bold" family="Arial Hebrew" pointSize="17"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Pin" translatesAutoresizingMaskIntoConstraints="NO" id="2K5-4f-sgc">
+                                <rect key="frame" x="15" y="44" width="16" height="16"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="8nH-Ed-QC8">
+                                <rect key="frame" x="46" y="44" width="35" height="17"/>
+                                <fontDescription key="fontDescription" name="HelveticaNeue" family="Helvetica Neue" pointSize="14"/>
+                                <color key="textColor" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="2K5-4f-sgc" firstAttribute="leading" secondItem="sMe-2A-xAI" secondAttribute="leading" constant="15" id="6rk-91-J9c"/>
+                            <constraint firstItem="SSV-nJ-217" firstAttribute="top" secondItem="sMe-2A-xAI" secondAttribute="top" constant="15" id="HF2-Mc-fRX"/>
+                            <constraint firstItem="8nH-Ed-QC8" firstAttribute="top" secondItem="SSV-nJ-217" secondAttribute="bottom" constant="10" id="Hih-q8-LjV"/>
+                            <constraint firstItem="SSV-nJ-217" firstAttribute="leading" secondItem="sMe-2A-xAI" secondAttribute="leading" constant="15" id="MuB-Pu-2Dh"/>
+                            <constraint firstItem="8nH-Ed-QC8" firstAttribute="leading" secondItem="2K5-4f-sgc" secondAttribute="trailing" constant="15" id="erP-wV-pLW"/>
+                            <constraint firstItem="2K5-4f-sgc" firstAttribute="top" secondItem="SSV-nJ-217" secondAttribute="bottom" constant="10" id="m9q-hl-nSG"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="sMe-2A-xAI" firstAttribute="top" secondItem="Om7-j0-JqX" secondAttribute="bottom" constant="5" id="03W-tc-IjG"/>
+                <constraint firstAttribute="bottom" secondItem="sMe-2A-xAI" secondAttribute="bottom" constant="20" id="19d-r3-n8O"/>
+                <constraint firstItem="sMe-2A-xAI" firstAttribute="centerX" secondItem="gTV-IL-0wX" secondAttribute="centerX" id="HlT-f9-Fa2"/>
+                <constraint firstItem="sMe-2A-xAI" firstAttribute="centerX" secondItem="Om7-j0-JqX" secondAttribute="centerX" id="Lrq-hX-FAI"/>
+                <constraint firstItem="sMe-2A-xAI" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="25" id="mTM-HG-Jf5"/>
+                <constraint firstItem="Om7-j0-JqX" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="tul-tt-9Re"/>
+                <constraint firstItem="Om7-j0-JqX" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="wB8-bd-0bc"/>
+                <constraint firstItem="sMe-2A-xAI" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="305" id="yax-2R-Mla"/>
+            </constraints>
+            <connections>
+                <outlet property="SpaceImg" destination="Om7-j0-JqX" id="Obc-FF-LOQ"/>
+                <outlet property="labelBackgroundView" destination="sMe-2A-xAI" id="1UW-Qd-BVe"/>
+                <outlet property="orbitLabel" destination="8nH-Ed-QC8" id="Hi1-aJ-Atd"/>
+                <outlet property="titleLabel" destination="SSV-nJ-217" id="oVy-JQ-AKb"/>
+            </connections>
+            <point key="canvasLocation" x="27.480916030534349" y="19.366197183098592"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="Pin" width="16" height="16"/>
+    </resources>
+</document>

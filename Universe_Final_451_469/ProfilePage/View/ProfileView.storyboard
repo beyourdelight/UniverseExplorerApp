@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23094" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23084"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Profile View Controller-->
+        <scene sceneID="s0d-6b-0kx">
+            <objects>
+                <viewController storyboardIdentifier="ProfileView" id="Y6W-OH-hqX" customClass="ProfileViewController" customModule="Universe_Final_451_469" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="5EZ-qb-Rvc">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Profile" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fI6-Hr-vhx">
+                                <rect key="frame" x="157" y="106.33333333333333" width="70" height="28.666666666666671"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="24"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="VbS-vA-A1T">
+                                <rect key="frame" x="16" y="265" width="361" height="180"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Email" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wMG-pd-dh3">
+                                        <rect key="frame" x="20" y="71" width="40" height="20"/>
+                                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="16"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Gif-7y-akk">
+                                        <rect key="frame" x="263" y="31" width="78" height="41"/>
+                                        <color key="tintColor" red="0.81960785390000002" green="0.3686274886" blue="0.34117650989999998" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Logout"/>
+                                        <connections>
+                                            <action selector="onTapLogoutButton:" destination="Y6W-OH-hqX" eventType="touchUpInside" id="2MX-ck-qXx"/>
+                                        </connections>
+                                    </button>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="niD-QW-tbP">
+                                        <rect key="frame" x="17" y="103" width="327" height="48"/>
+                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="327" id="AX5-3W-73K"/>
+                                            <constraint firstAttribute="height" constant="48" id="j9B-bR-9mb"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="niD-QW-tbP" firstAttribute="top" secondItem="Gif-7y-akk" secondAttribute="bottom" constant="31" id="5lo-a7-wwN"/>
+                                    <constraint firstItem="wMG-pd-dh3" firstAttribute="leading" secondItem="VbS-vA-A1T" secondAttribute="leading" constant="20" id="B4V-HR-2je"/>
+                                    <constraint firstItem="niD-QW-tbP" firstAttribute="leading" secondItem="VbS-vA-A1T" secondAttribute="leading" constant="17" id="Rsv-qW-hL9"/>
+                                    <constraint firstItem="Gif-7y-akk" firstAttribute="top" secondItem="VbS-vA-A1T" secondAttribute="top" constant="31" id="TSY-Id-K4s"/>
+                                    <constraint firstAttribute="trailing" secondItem="Gif-7y-akk" secondAttribute="trailing" constant="20" id="Zqt-JC-TZX"/>
+                                    <constraint firstAttribute="height" constant="180" id="j2i-Th-VPo"/>
+                                    <constraint firstItem="wMG-pd-dh3" firstAttribute="top" secondItem="VbS-vA-A1T" secondAttribute="top" constant="71" id="rXn-WQ-rez"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="vDu-zF-Fre"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="vDu-zF-Fre" firstAttribute="trailing" secondItem="fI6-Hr-vhx" secondAttribute="trailing" constant="166" id="5q3-wa-yAL"/>
+                            <constraint firstItem="fI6-Hr-vhx" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" constant="157" id="ClD-LW-eOL"/>
+                            <constraint firstItem="fI6-Hr-vhx" firstAttribute="top" secondItem="vDu-zF-Fre" secondAttribute="top" constant="47.333333333333314" id="SCQ-fo-tm4"/>
+                            <constraint firstItem="VbS-vA-A1T" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" constant="16" id="UEz-Hs-fDc"/>
+                            <constraint firstItem="VbS-vA-A1T" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" constant="16" id="YIU-gk-zdc"/>
+                            <constraint firstItem="VbS-vA-A1T" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" constant="16" id="lcM-Gc-JEb"/>
+                            <constraint firstItem="vDu-zF-Fre" firstAttribute="trailing" secondItem="VbS-vA-A1T" secondAttribute="trailing" constant="16" id="mtp-hV-MZ5"/>
+                            <constraint firstItem="vDu-zF-Fre" firstAttribute="bottom" secondItem="VbS-vA-A1T" secondAttribute="bottom" constant="373" id="vlA-L4-cs9"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="backgroundView" destination="VbS-vA-A1T" id="mS5-3W-0Bg"/>
+                        <outlet property="showEmailLabel" destination="niD-QW-tbP" id="Wh9-0r-pRi"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Ief-a0-LHa" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="130.53435114503816" y="-28.169014084507044"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

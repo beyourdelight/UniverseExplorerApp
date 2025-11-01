@@ -1,0 +1,5 @@
+#import <Foundation/Foundation.h>
+@interface PodsDummy_Pods_Universe_Final_451_469_Universe_Final_451_469UITests : NSObject
+@end
+@implementation PodsDummy_Pods_Universe_Final_451_469_Universe_Final_451_469UITests
+@end
